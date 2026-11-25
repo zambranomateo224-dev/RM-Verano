@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+<rect width="900" height="260" fill="#F7F3EA"/>
+<text x="40" y="155" font-family="DejaVu Sans, sans-serif" font-size="118" font-weight="700" letter-spacing="10" fill="#242820">RM</text>
+<path d="M340 70 L340 190 M340 130 L430 130" stroke="#B85C38" stroke-width="7" fill="none"/>
+<text x="470" y="115" font-family="DejaVu Sans, sans-serif" font-size="34" letter-spacing="5" fill="#242820">VERANO</text>
+<text x="470" y="160" font-family="DejaVu Sans, sans-serif" font-size="22" letter-spacing="3" fill="#6B6B5E">VISTE TU MOMENTO</text>
+</svg>

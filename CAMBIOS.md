@@ -1,0 +1,40 @@
+# CAMBIOS — RM Verano
+
+## Versión 1.1 — 12 de noviembre de 2026 (Entrega E3)
+
+### Contenido y estructura
+- Se completaron las cinco páginas definidas en el brief: Inicio, Colección, Nosotros, Inspiración y Contacto.
+- Inicio incluye hero, colección destacada, categorías, esencia de marca y llamada a la acción.
+- Colección incluye introducción, filtros funcionales por categoría, grilla de tres productos, enlaces a detalles, bloque de novedades y CTA.
+- Nosotros incluye historia, valores, materiales y recomendaciones de cuidado, además de CTA.
+- Inspiración incluye artículos editoriales, consejos, galería visual y CTA.
+- Contacto incluye correo, enlaces a Instagram y TikTok, ubicación general en Ecuador y CTA.
+- Se mantiene el contenido de marca y no se inventan precios ni disponibilidad.
+
+### Diseño y experiencia
+- Se conserva la identidad del plan: paleta (#F7F3EA, #FFFFFF, #242820, #5F6258, #D8D2C6 y #B85C38), tipografía DejaVu Sans, logotipo, esquinas de 8 px y ancho máximo de 1180 px.
+- Se mantiene el encabezado fijo, menú de escritorio y menú desplegable en móvil.
+- Se mantiene un pie de página común en las cinco páginas, con navegación y apartados informativos de Privacidad y Términos.
+- Se adaptaron las grillas y controles para anchos de 360 px, 768 px y 1280 px.
+- Se añadieron animaciones sutiles y respeto por `prefers-reduced-motion`.
+
+### Accesibilidad
+- Cada página tiene un único H1.
+- Se añadieron textos alternativos descriptivos a las imágenes de contenido.
+- Se incorporó un enlace para saltar al contenido principal.
+- Se reforzaron los estados de foco visible para enlaces, botones y controles.
+- Los filtros usan botones con `aria-pressed` y un estado de resultados con `aria-live`.
+- El menú móvil comunica su estado mediante `aria-expanded` y `aria-controls`.
+- Se conservaron colores de texto y botones con contraste previsto conforme al plan; verificar nuevamente en el dispositivo de presentación.
+
+### Código y compilación
+- Se ordenó `src/main.js` por componentes compartidos, páginas y comportamiento interactivo.
+- Se mantuvo `src/style.css` como hoja de estilos central.
+- El comando `npm run build` genera la carpeta `dist/` con las cinco páginas y recursos necesarios.
+- El ZIP contiene fuentes, recursos, documentación y versión compilada; no contiene `node_modules`.
+
+### Limitaciones conocidas antes de publicación real
+- RM Verano es una marca ficticia para un proyecto académico.
+- `hola@rmverano.example` y los perfiles generales de Instagram y TikTok son demostrativos; deben reemplazarse si la marca se publica.
+- Los apartados de Privacidad y Términos son informativos para el prototipo académico y no sustituyen asesoría legal.
+- No se implementó procesamiento de pagos, inventario ni almacenamiento de suscripciones.
