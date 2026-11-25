@@ -38,3 +38,12 @@
 - `hola@rmverano.example` y los perfiles generales de Instagram y TikTok son demostrativos; deben reemplazarse si la marca se publica.
 - Los apartados de Privacidad y Términos son informativos para el prototipo académico y no sustituyen asesoría legal.
 - No se implementó procesamiento de pagos, inventario ni almacenamiento de suscripciones.
+
+
+## Versión 1.2 — 25 de noviembre de 2026 (TC1: Complementos)
+- Se incorporó favicon en formatos ICO, SVG y PNG dentro de `public/`.
+- Se creó un ícono cuadrado de marca para Google de 48 × 48 px y variantes de 96, 192 y 512 px.
+- Se diseñó una imagen Open Graph de 1200 × 630 px con identidad visual RM Verano.
+- Se añadieron metadatos Open Graph completos (tipo, título, descripción, URL, imagen, dimensiones y texto alternativo) en las cinco páginas.
+- Se añadieron metadatos para tarjetas de Twitter y enlaces canonical.
+- Se documentó el reemplazo del dominio provisional por la URL real del sitio al publicarlo.

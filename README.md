@@ -34,3 +34,17 @@ npm run preview
 El ZIP incluye el código fuente, recursos gráficos, tipografías, documentación, `CAMBIOS.md`, `PRESENTACION.md` y el sitio compilado en `dist/`. No incluye `node_modules`.
 
 **Nota:** RM Verano es una marca ficticia. El correo `hola@rmverano.example` y los perfiles sociales son demostrativos.
+
+
+## TC1 — Complementos
+- Favicon: `public/favicon.ico`, `public/favicon.svg` y `public/favicon.png`.
+- Ícono cuadrado para Google: `public/icons/google-icon-48.png` (48 × 48 px), además de versiones 96, 192 y 512 px.
+- Imagen Open Graph: `public/og-rm-verano.jpg` (1200 × 630 px).
+- Las cinco páginas incluyen favicon, canonical y metadatos Open Graph/Twitter.
+
+### Antes de publicar en GitHub
+Busca `TU-DOMINIO-PUBLICO.com` en los cinco archivos HTML y reemplázalo por la URL pública real del sitio, incluyendo las rutas correspondientes. Las URL absolutas son necesarias para que las plataformas sociales puedan leer correctamente `og:url` y `og:image`.
+
+### Git
+El historial incluye dos commits: uno para la entrega P2 y otro para los complementos TC1.
+El repositorio está preparado sin `node_modules/` ni `dist/`. Ejecuta `npm run build` para generar `dist/` localmente.
