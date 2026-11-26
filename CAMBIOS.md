@@ -47,3 +47,8 @@
 - Se añadieron metadatos Open Graph completos (tipo, título, descripción, URL, imagen, dimensiones y texto alternativo) en las cinco páginas.
 - Se añadieron metadatos para tarjetas de Twitter y enlaces canonical.
 - Se documentó el reemplazo del dominio provisional por la URL real del sitio al publicarlo.
+## TC1 - Complementos
+- Se incorporó favicon.
+- Se agregó icono para Google.
+- Se configuraron metadatos Open Graph.
+- Se preparó la imagen para compartir en redes.
