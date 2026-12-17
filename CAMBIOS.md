@@ -47,3 +47,20 @@
 - Se añadieron metadatos Open Graph completos (tipo, título, descripción, URL, imagen, dimensiones y texto alternativo) en las cinco páginas.
 - Se añadieron metadatos para tarjetas de Twitter y enlaces canonical.
 - Se documentó el reemplazo del dominio provisional por la URL real del sitio al publicarlo.
+
+
+## Versión 1.2 — 16 de diciembre de 2026 (Proyecto 3)
+
+### Truco adaptado a RM Verano
+- Se añadió en la página Colección el generador interactivo “Arma tu look de verano”.
+- El botón “Sorpréndeme con un look” selecciona al azar una de tres combinaciones construidas con los productos reales del catálogo.
+- El resultado muestra el nombre del look, una breve recomendación y un enlace a las prendas relacionadas.
+- El resultado se anuncia con `aria-live`; el componente se adapta a celular y escritorio. No es un botón decorativo: cada clic genera una recomendación visible.
+
+### Ajustes del plan
+- Se amplió `plan.pdf` con la funcionalidad nueva, su propósito, comportamiento, ubicación y criterios visuales, manteniendo la identidad de marca definida en el plan original.
+
+### GitHub y compilación
+- Se incorporó un flujo de GitHub Actions para compilar el sitio y publicar `dist/` en GitHub Pages en cada push a `main`.
+- Se verificó la generación de las cinco páginas y los recursos estáticos con `npm run build`.
+- Los cambios de esta versión se registran en un commit nuevo.

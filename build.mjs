@@ -14,4 +14,11 @@ await cp(path.join(root,'public'),out,{recursive:true});
 await cp(path.join(root,'CAMBIOS.md'),path.join(out,'CAMBIOS.md'));
 await cp(path.join(root,'README.md'),path.join(out,'README.md'));
 await cp(path.join(root,'PRESENTACION.md'),path.join(out,'PRESENTACION.md'));
-console.log('Build correcto: sitio estático generado en dist/.');
+// GitHub Pages publica este repositorio bajo /RM-Verano/ (no en la raíz del dominio).
+for (const file of ['index.html','coleccion.html','nosotros.html','inspiracion.html','contacto.html','main.js','style.css']) {
+  const target=path.join(out,file);
+  let content=await readFile(target,'utf8');
+  content=content.replace(/([\"'\(])\/(?!\/)/g, '$1/RM-Verano/');
+  await writeFile(target,content);
+}
+console.log('Build correcto: sitio estático generado en dist/ para GitHub Pages.');

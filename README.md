@@ -48,3 +48,10 @@ Busca `TU-DOMINIO-PUBLICO.com` en los cinco archivos HTML y reemplázalo por la 
 ### Git
 El historial incluye dos commits: uno para la entrega P2 y otro para los complementos TC1.
 El repositorio está preparado sin `node_modules/` ni `dist/`. Ejecuta `npm run build` para generar `dist/` localmente.
+
+
+## Proyecto 3 — Truco interactivo
+En **Colección**, prueba “Sorpréndeme con un look”: el generador propone al azar combinaciones con prendas del catálogo y enlaza a los productos relacionados.
+
+## Publicación en GitHub Pages
+El flujo `.github/workflows/deploy.yml` compila el sitio y publica la carpeta `dist/` al hacer push a `main`. En GitHub, configura **Settings → Pages → Build and deployment → Source: GitHub Actions**.

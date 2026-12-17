@@ -22,3 +22,6 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #24
 @media(max-width:760px){.legal-links{flex-direction:column;gap:12px}.gallery-grid img{height:250px}}
 @media(max-width:470px){.filter-bar{gap:8px}.filter-label{width:100%;margin-bottom:2px}.filter-btn{flex:1;padding:11px 8px}.gallery-grid{grid-template-columns:1fr}.gallery-grid img{height:300px}.legal-links{padding-top:14px}}
 @media(prefers-reduced-motion:reduce){.reveal{animation:none!important}}
+
+/* Generador de looks: funcionalidad de marca para Proyecto 3. */
+.look-mixer{margin:42px 0 12px;padding:30px;background:#EDE4D5;border:1px solid #D8D2C6;border-radius:8px;display:grid;grid-template-columns:1.1fr 1fr;gap:18px 30px;align-items:center}.look-mixer h2{font-size:clamp(26px,3.5vw,38px);letter-spacing:-.05em;margin:10px 0}.look-mixer p{max-width:520px;color:#5F6258;line-height:1.8;font-size:14px}.look-result{min-height:104px;padding:18px;background:#fff;border:1px solid #D8D2C6;border-radius:8px;display:flex;flex-direction:column;gap:8px}.look-result strong{font-size:16px}.look-result span{font-size:13px;line-height:1.7;color:#5F6258}.look-result a{font-size:12px;font-weight:700;color:#B85C38}.look-mixer>.btn{justify-self:start}@media(max-width:760px){.look-mixer{grid-template-columns:1fr;padding:22px}.look-mixer>.btn{width:100%}}

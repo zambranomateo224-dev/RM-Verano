@@ -1,4 +1,4 @@
-import './style.css';
+
 
 const A = '/imagenes/';
 const nav = [
@@ -60,6 +60,11 @@ const pages = {
           <article class="product-card reveal" data-category="basicos" id="camiseta-salvia"><img src="${A}camiseta-salvia.jpg" alt="Camiseta color salvia de la colección RM Verano"><div class="product-info"><span class="eyebrow">ESENCIAL DIARIO · BÁSICOS</span><h2>Camiseta salvia</h2><p>Un básico suave para todos los días.</p><a class="btn secondary" href="#camiseta-salvia">Ver detalles</a></div></article>
           <article class="product-card reveal" data-category="shorts" id="short-terracota"><img src="${A}short-terracota.jpg" alt="Short relajado color terracota de la colección RM Verano"><div class="product-info"><span class="eyebrow">CORTE RELAJADO · SHORTS</span><h2>Short terracota</h2><p>Corte relajado para moverte con libertad.</p><a class="btn secondary" href="#short-terracota">Ver detalles</a></div></article>
         </div>
+        <section class="look-mixer" aria-labelledby="look-mixer-title">
+          <div><span class="eyebrow">EL TRUCO RM · COMBINA SIN COMPLICARTE</span><h2 id="look-mixer-title">Arma tu look de verano</h2><p>¿No sabes qué ponerte? Deja que RM Verano te proponga una combinación con las prendas de la colección.</p></div>
+          <div class="look-result" id="look-result" aria-live="polite"><strong>Tu próxima combinación te espera.</strong><span>Presiona el botón para descubrir un look.</span></div>
+          <button class="btn" id="generate-look" type="button">Sorpréndeme con un look</button>
+        </section>
         <div class="actions"><a class="btn secondary" href="/index.html">Volver al inicio</a></div>
       </div></section>
       <section class="section white"><div class="wrap newsletter feature reveal"><div><span class="eyebrow">NEWSLETTER · NOVEDADES</span><h2>El verano tiene muchas formas.</h2><p class="copy">Descubre ideas para combinar tus básicos y encuentra inspiración para tus próximos planes. Para este proyecto académico, las novedades se consultan directamente por correo.</p><a class="btn" href="/contacto.html">Consultar novedades</a></div><img src="${A}coleccion-verano.jpg" alt="Selección de prendas de verano RM Verano"></div></section>
@@ -123,4 +128,21 @@ if (page === 'coleccion') {
     });
     status.textContent = `Mostrando ${visible} ${visible === 1 ? 'producto' : 'productos'}.`;
   }));
+}
+
+// Truco de marca: generador aleatorio de looks con productos reales de RM Verano.
+if (page === 'coleccion') {
+  const looks = [
+    { title: 'Look fresco para el día', detail: 'Camisa de lino + Short terracota. Una combinación ligera para pasear o salir con amigos.', target: '#camisa-lino' },
+    { title: 'Look casual y relajado', detail: 'Camiseta salvia + Short terracota. Tonos naturales para un plan sin complicaciones.', target: '#camiseta-salvia' },
+    { title: 'Look natural y versátil', detail: 'Camisa de lino + Camiseta salvia. Combina texturas y tonos suaves para un estilo sencillo.', target: '#short-terracota' }
+  ];
+  const generateButton = document.querySelector('#generate-look');
+  const result = document.querySelector('#look-result');
+  if (generateButton && result) {
+    generateButton.addEventListener('click', () => {
+      const choice = looks[Math.floor(Math.random() * looks.length)];
+      result.innerHTML = `<strong>${choice.title}</strong><span>${choice.detail}</span><a href="${choice.target}">Ver prendas de la combinación</a>`;
+    });
+  }
 }
