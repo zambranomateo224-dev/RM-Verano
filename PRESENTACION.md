@@ -18,3 +18,9 @@ Muchas gracias.
 3. Mostrar Nosotros e Inspiración para explicar sus secciones.
 4. Abrir Contacto y señalar los canales demostrativos y la ubicación general.
 5. Reducir el ancho del navegador para demostrar el menú móvil y el diseño responsive.
+
+
+## Demostración del truco (Proyecto 3)
+6. En Colección, baja hasta “Arma tu look de verano”. Presiona “Sorpréndeme con un look” varias veces para demostrar que el resultado cambia.
+7. Abre el enlace del resultado para mostrar las prendas relacionadas. Explica que la herramienta usa los tres productos reales del catálogo y respeta los colores, bordes y tipografía del plan.
+8. En GitHub, muestra el commit nuevo y la ejecución de Actions que compila y publica el sitio.
