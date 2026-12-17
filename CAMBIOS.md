@@ -64,3 +64,14 @@
 - Se incorporó un flujo de GitHub Actions para compilar el sitio y publicar `dist/` en GitHub Pages en cada push a `main`.
 - Se verificó la generación de las cinco páginas y los recursos estáticos con `npm run build`.
 - Los cambios de esta versión se registran en un commit nuevo.
+
+## E2 — Publicado + SEO
+
+- Cinco páginas renderizadas como HTML estático con título, descripción y canonical únicos; se conserva el diseño y los recursos.
+- Dominio previsto: `https://rm-verano.pages.dev/` (configurable con SITE_URL).
+- Generación de sitemap XML, robots.txt, redirecciones de rutas antiguas y página 404 con noindex.
+- Seis cabeceras HTTP mediante public/_headers para Cloudflare Pages; calificación pendiente hasta comprobar el sitio publicado.
+- Compilación en raíz para Cloudflare y prefijo de GitHub Pages en el workflow existente.
+- Detalles de productos desplegables y generador de looks con enlaces a todas las prendas de cada combinación.
+- Validaciones locales: compilación, estructura SEO, rutas, recursos, filtros, menú y generador con DOM.
+- Search Console y calificación de seguridad requieren pruebas después de publicar.

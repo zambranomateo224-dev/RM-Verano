@@ -1,57 +1,46 @@
-# RM Verano — Sitio web (Proyecto 2 UIDE, Entrega E3)
+# RM Verano — Proyecto 3 · E2 Publicado + SEO
 
-Sitio web estático multipágina de la marca ficticia RM Verano.
+Sitio estático de la marca ficticia RM Verano, con cinco páginas y el generador de looks de la entrega anterior.
 
-## Páginas
-- `index.html` — Inicio
-- `coleccion.html` — Colección (incluye filtros interactivos)
-- `nosotros.html` — Nosotros
-- `inspiracion.html` — Inspiración
-- `contacto.html` — Contacto
-- `PRESENTACION.md` — Guion breve para la exposición en clase
+## Ejecutar y compilar
 
-## Requisitos
-- Node.js 18 o superior
+Requiere Node.js 18 o superior. No necesita instalar dependencias.
 
-## Ejecutar en desarrollo
-```bash
-npm run dev
-```
-Abre `http://localhost:4173`.
-
-## Compilar para producción
-```bash
-npm run build
-```
-El resultado se genera en `dist/`.
-
-## Vista previa de producción
-```bash
-npm run preview
+```powershell
+npm.cmd run dev
 ```
 
-## Entrega E3
-El ZIP incluye el código fuente, recursos gráficos, tipografías, documentación, `CAMBIOS.md`, `PRESENTACION.md` y el sitio compilado en `dist/`. No incluye `node_modules`.
+Abre http://localhost:4173/. Para generar el sitio de producción:
 
-**Nota:** RM Verano es una marca ficticia. El correo `hola@rmverano.example` y los perfiles sociales son demostrativos.
+```powershell
+npm.cmd run build
+```
 
+El resultado está en `dist/` (no se sube a GitHub). Cada página se genera con contenido HTML, enlaces canónicos, título y descripción únicos. Se generan `dist/sitemap.xml` y `dist/robots.txt`; `public/_headers` y `public/_redirects` se copian al resultado.
 
-## TC1 — Complementos
-- Favicon: `public/favicon.ico`, `public/favicon.svg` y `public/favicon.png`.
-- Ícono cuadrado para Google: `public/icons/google-icon-48.png` (48 × 48 px), además de versiones 96, 192 y 512 px.
-- Imagen Open Graph: `public/og-rm-verano.jpg` (1200 × 630 px).
-- Las cinco páginas incluyen favicon, canonical y metadatos Open Graph/Twitter.
+## Publicar E2 en Cloudflare Pages (con GitHub)
 
-### Antes de publicar en GitHub
-Busca `TU-DOMINIO-PUBLICO.com` en los cinco archivos HTML y reemplázalo por la URL pública real del sitio, incluyendo las rutas correspondientes. Las URL absolutas son necesarias para que las plataformas sociales puedan leer correctamente `og:url` y `og:image`.
+1. Abre la carpeta del proyecto extraído en VS Code. Comprueba con `git log --oneline -4` que existe el commit E2.
+2. Ejecuta `git remote -v` y comprueba que el destino es el repositorio autorizado de RM Verano. El original es https://github.com/zambranomateo224-dev/RM-Verano.
+3. Ejecuta `git push -u origin main`. Si la rama remota tiene cambios nuevos, no fuerces el push: revísalos antes.
+4. En Cloudflare, entra a **Workers & Pages > Create application > Continue to Pages > Connect GitHub** y selecciona RM-Verano.
+5. Configura el nombre del proyecto `rm-verano`, rama `main`, framework **None**, Build command `npm run build`, Build output directory `dist`. Deja el directorio raíz vacío si package.json está en el nivel principal.
+6. Pulsa **Save and Deploy**. Si Cloudflare asigna otro dominio, añade la variable de entorno de producción `SITE_URL` con el dominio real HTTPS (incluye solo el dominio, no una ruta) y vuelve a desplegar. La configuración inicial usa https://rm-verano.pages.dev/.
+7. Abre el dominio público que muestra Cloudflare. Comprueba sus cinco páginas, `/robots.txt` y `/sitemap.xml`.
+8. Analiza la URL pública en https://securityheaders.com/. El archivo _headers está configurado para la nota exigida; la calificación efectiva debe verificarse en línea.
 
-### Git
-El historial incluye dos commits: uno para la entrega P2 y otro para los complementos TC1.
-El repositorio está preparado sin `node_modules/` ni `dist/`. Ejecuta `npm run build` para generar `dist/` localmente.
+## Google Search Console
 
+- En https://search.google.com/search-console/, añade la propiedad con prefijo URL del dominio público real.
+- Descarga el archivo HTML de verificación de Google y cópialo a `public/` sin modificar su nombre ni su contenido; haz `git add public/`, `git commit -m "Verificación Search Console"`, `git push`. Espera el despliegue de Cloudflare y verifica.
+- En **Sitemaps**, introduce `sitemap.xml` y envíalo.
+- En **Inspección de URLs**, pega la URL principal, prueba la URL publicada y solicita indexación si aún no está indexada. Google decide cuándo indexar.
+- Guarda las tres capturas reales: propiedad verificada, sitemap enviado/procesado e inspección de URL. Guarda también la captura de la nota de Security Headers.
 
-## Proyecto 3 — Truco interactivo
-En **Colección**, prueba “Sorpréndeme con un look”: el generador propone al azar combinaciones con prendas del catálogo y enlaza a los productos relacionados.
+## GitHub Pages
 
-## Publicación en GitHub Pages
-El flujo `.github/workflows/deploy.yml` compila el sitio y publica la carpeta `dist/` al hacer push a `main`. En GitHub, configura **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+El flujo anterior de GitHub Actions se mantiene y compila bajo `/RM-Verano/` con rutas compatibles. El canonical apunta al dominio principal de Cloudflare. Si se publica solo en GitHub Pages, las cabeceras de `_headers` no se aplican de la misma manera.
+
+## Funcionalidades
+
+En Colección están los filtros, los detalles desplegables y el generador de looks con enlaces a las prendas correspondientes. El correo y las redes son demostrativos; el sitio académico no representa una tienda activa.
